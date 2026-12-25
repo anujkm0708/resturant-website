@@ -1,0 +1,17 @@
+data/
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite*
+*.db
+*.db-*
+*.log
+.npmrc
+credentials*.json
+service-account*.json

@@ -1,0 +1,15 @@
+{
+  "name": "tavola",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "mail:check": "node --env-file=.env check-mail.js",
+    "test": "node test.js",
+    "mail:setup": "zsh setup-gmail.zsh"
+  },
+  "dependencies": {
+    "nodemailer": "10.6.7"
+  }
+}
